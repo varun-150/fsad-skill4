@@ -1,0 +1,4 @@
+com\experiment\di\config\AppConfig.class
+com\experiment\di\model\Student.class
+com\experiment\di\DIApplication.class
+com\experiment\di\runner\DemoController.class

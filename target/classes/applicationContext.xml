@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="studentConstructor" class="com.experiment.di.model.Student">
+        <constructor-arg index="0" type="java.lang.String" value="STU-XML-01"/>
+        <constructor-arg index="1" type="java.lang.String" value="Alice Johnson"/>
+        <constructor-arg index="2" type="java.lang.String" value="Computer Science"/>
+        <constructor-arg index="3" type="int"              value="2"/>
+    </bean>
+
+    <bean id="studentSetter" class="com.experiment.di.model.Student">
+        <property name="studentId" value="STU-XML-02"/>
+        <property name="name"      value="Bob Smith"/>
+        <property name="course"    value="Information Technology"/>
+        <property name="year"      value="3"/>
+    </bean>
+
+    <bean id="studentMixed" class="com.experiment.di.model.Student">
+        <constructor-arg index="0" value="STU-XML-03"/>
+        <constructor-arg index="1" value="Carol White"/>
+        <constructor-arg index="2" value="Data Science"/>
+        <constructor-arg index="3" value="1"/>
+        <property name="course" value="Data Science (Hons)"/>
+    </bean>
+
+</beans>
